@@ -14,16 +14,7 @@ Construire un pipeline complet de data science financière : collecte de donnée
 - **Visualisation** — Matplotlib
 
 ## Structure
-equity_research/
-├── src/
-│   ├── data_pipeline.py   # Téléchargement et stockage des données
-│   ├── features.py        # Feature engineering financier
-│   ├── ml_models.py       # Modèles ML et clustering
-│   └── visualizations.py  # Graphiques
-├── data/                  # Base SQLite
-├── outputs/               # Graphiques générés
-└── requirements.txt
-
+![Structure](outputs/structure.png)
 ## Pipeline
 
 ### 1. Data Pipeline
