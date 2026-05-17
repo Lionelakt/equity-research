@@ -1,0 +1,14 @@
+yfinance
+sqlalchemy
+polars
+scikit-learn
+matplotlib
+seaborn
+fpdf2
+xgboost
+statsmodels
+pandas
+numpy
+scipy
+openpyxl
+pyarrow
