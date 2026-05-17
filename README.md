@@ -6,6 +6,13 @@ Système automatisé d'analyse de portefeuille boursier — données réelles S&
 
 Construire un pipeline complet de data science financière : collecte de données, feature engineering, machine learning et visualisation, dans un contexte proche d'un desk quantitatif.
 
+## Résultats
+
+![Clustering](outputs/clustering.png)
+![Markowitz](outputs/markowitz.png)
+![VaR Monte Carlo](outputs/var_mc.png)
+![Smile de volatilité](outputs/smile_vol.png)
+
 ## Stack
 
 - **Python** — Pandas, Polars, NumPy, Scikit-learn, XGBoost, Statsmodels
